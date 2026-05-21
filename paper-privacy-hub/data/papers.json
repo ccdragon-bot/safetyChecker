@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Privacy-Preserving Literature Management",
+    "authors": [
+      "Li Wei",
+      "Chen Yu"
+    ],
+    "year": 2026,
+    "venue": "Secure Research Systems",
+    "doi": "",
+    "url": "",
+    "abstract": "A demo record about managing academic papers without remote upload.",
+    "tags": [
+      "privacy",
+      "local-first",
+      "papers"
+    ],
+    "notes": "",
+    "paper_id": "9b91405f84e3",
+    "created_at": "2026-05-21T03:29:37+00:00",
+    "updated_at": "2026-05-21T03:29:37+00:00"
+  },
+  {
+    "title": "Auditable Metadata Workflows for Research Teams",
+    "authors": [
+      "Alice Zhang",
+      "Ming Zhao"
+    ],
+    "year": 2025,
+    "venue": "Journal of Research Infrastructure",
+    "doi": "",
+    "url": "",
+    "abstract": "A demo record about traceable paper metadata and export controls.",
+    "tags": [
+      "metadata",
+      "audit",
+      "workflow"
+    ],
+    "notes": "",
+    "paper_id": "a876dc034e3a",
+    "created_at": "2026-05-21T03:29:37+00:00",
+    "updated_at": "2026-05-21T03:29:37+00:00"
+  }
+]

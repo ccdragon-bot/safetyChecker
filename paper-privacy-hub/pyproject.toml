@@ -1,0 +1,41 @@
+[project]
+name = "paper-privacy-hub"
+version = "0.1.0"
+description = "A local-first paper integration and management platform focused on privacy and safety."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Paper Privacy Hub Team" }]
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.9.0,<0.10.0"]
+build-backend = "uv_build"
+
+[project.scripts]
+paperhub = "paper_privacy_hub.cli:main"
+paperhub-web = "paper_privacy_hub.web:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.8.0",
+  "ty>=0.0.1a18",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+addopts = "-q -p no:cacheprovider"
+testpaths = ["tests"]
+
+[tool.ty.environment]
+python-version = "3.11"
+
+[tool.ty.terminal]
+error-on-warning = true

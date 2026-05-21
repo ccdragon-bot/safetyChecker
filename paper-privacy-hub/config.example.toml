@@ -1,0 +1,15 @@
+# Paper Privacy Hub example configuration.
+# The current demo app works without a config file; this documents the intended
+# local-first deployment defaults.
+
+[storage]
+database = "data/papers.json"
+allow_remote_storage = false
+
+[web]
+host = "127.0.0.1"
+port = 8765
+
+[security]
+max_form_bytes = 65536
+allowed_export_formats = ["json", "csv"]
